@@ -1,0 +1,17 @@
+# Atmel / Microchip Studio build outputs
+Debug/
+Release/
+.vs/
+*.atsuo
+*.o
+*.d
+*.elf
+*.lss
+*.map
+*.srec
+*.eep
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
