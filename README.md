@@ -2,7 +2,7 @@
 
 > **Tác giả:** Lê Đức Tuấn (MSSV: 23130060 — Lớp 23CVD)  
 > **Đơn vị:** Khoa Vật lý – Vật lý kỹ thuật, Trường ĐH Khoa học Tự nhiên, ĐHQG TP.HCM  
-> **Học phần:** Vi điều khiển & Hệ thống nhúng
+> **Học phần:** Vi điều khiển
 
 ## Tổng quan
 Hệ thống quạt cầm tay đa năng xây dựng trên vi điều khiển **ATmega128** (`F_CPU = 7.3728 MHz`), có khả năng đo nhiệt độ môi trường qua cảm biến **LM35** để tự động điều chỉnh tốc độ gió mượt bằng **PWM Timer3** (hoặc chọn 3 cấp gió thủ công), kết hợp động cơ bước đảo gió linh hoạt theo góc **90° / 180° / 360°**, điều khiển qua **Keypad 4x4** và hiển thị trực tiếp trên **LCD 16x2**.
